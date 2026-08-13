@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Q1 Risk Register · Diagram Design</title>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --color-paper: #f5f5f5; --color-ink: #2d3142; --color-muted: #4f5d75; --color-accent: #eb6c36;
+      --font-sans: 'Geist', system-ui, sans-serif; --font-serif: 'Instrument Serif', serif; --font-mono: 'Geist Mono', ui-monospace, monospace;
+    }
+    body { font-family: var(--font-sans); background: var(--color-paper); color: var(--color-ink); min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 3rem 2rem; }
+    .frame { max-width: 1200px; width: 100%; }
+    .eyebrow { font-family: var(--font-mono); font-size: 0.66rem; font-weight: 500; letter-spacing: 0.18em; text-transform: uppercase; color: var(--color-muted); margin-bottom: 0.5rem; }
+    h1 { font-family: var(--font-serif); font-size: clamp(1.5rem, 2.4vw + 0.75rem, 2rem); font-weight: 400; letter-spacing: -0.02em; line-height: 1.15; color: var(--color-ink); margin-bottom: 1.5rem; }
+    svg { width: 100%; min-width: 900px; display: block; }
+  </style>
+</head>
+<body>
+  <div class="frame">
+    <p class="eyebrow">Risk matrix · Diagram Design</p>
+    <h1>Q1 risk register · Likelihood × Impact</h1>
+
+    <svg viewBox="0 0 900 680" xmlns="http://www.w3.org/2000/svg">
+      <rect width="100%" height="100%" fill="#f5f5f5"/>
+
+      <!-- Grid cells: x=280..680 (4x100), y=100..420 (4x80). Row order top->bottom = impact 4,3,2,1 -->
+      <!-- impact 4 (top) -->
+      <rect x="280" y="100" width="100" height="80" fill="rgba(235,108,54,0.11)" stroke="rgba(45,49,66,0.12)" stroke-width="1"/>
+      <rect x="380" y="100" width="100" height="80" fill="rgba(235,108,54,0.21)" stroke="rgba(45,49,66,0.12)" stroke-width="1"/>
+      <rect x="480" y="100" width="100" height="80" fill="rgba(235,108,54,0.30)" stroke="rgba(45,49,66,0.12)" stroke-width="1"/>
+      <rect x="580" y="100" width="100" height="80" fill="rgba(235,108,54,0.40)" stroke="rgba(45,49,66,0.12)" stroke-width="1"/>
+      <!-- impact 3 -->
+      <rect x="280" y="180" width="100" height="80" fill="rgba(235,108,54,0.09)" stroke="rgba(45,49,66,0.12)" stroke-width="1"/>
+      <rect x="380" y="180" width="100" height="80" fill="rgba(235,108,54,0.16)" stroke="rgba(45,49,66,0.12)" stroke-width="1"/>
+      <rect x="480" y="180" width="100" height="80" fill="rgba(235,108,54,0.23)" stroke="rgba(45,49,66,0.12)" stroke-width="1"/>
+      <rect x="580" y="180" width="100" height="80" fill="rgba(235,108,54,0.30)" stroke="rgba(45,49,66,0.12)" stroke-width="1"/>
+      <!-- impact 2 -->
+      <rect x="280" y="260" width="100" height="80" fill="rgba(235,108,54,0.06)" stroke="rgba(45,49,66,0.12)" stroke-width="1"/>
+      <rect x="380" y="260" width="100" height="80" fill="rgba(235,108,54,0.11)" stroke="rgba(45,49,66,0.12)" stroke-width="1"/>
+      <rect x="480" y="260" width="100" height="80" fill="rgba(235,108,54,0.16)" stroke="rgba(45,49,66,0.12)" stroke-width="1"/>
+      <rect x="580" y="260" width="100" height="80" fill="rgba(235,108,54,0.21)" stroke="rgba(45,49,66,0.12)" stroke-width="1"/>
+      <!-- impact 1 (bottom) -->
+      <rect x="280" y="340" width="100" height="80" fill="rgba(235,108,54,0.04)" stroke="rgba(45,49,66,0.12)" stroke-width="1"/>
+      <rect x="380" y="340" width="100" height="80" fill="rgba(235,108,54,0.06)" stroke="rgba(45,49,66,0.12)" stroke-width="1"/>
+      <rect x="480" y="340" width="100" height="80" fill="rgba(235,108,54,0.09)" stroke="rgba(45,49,66,0.12)" stroke-width="1"/>
+      <rect x="580" y="340" width="100" height="80" fill="rgba(235,108,54,0.11)" stroke="rgba(45,49,66,0.12)" stroke-width="1"/>
+
+      <!-- Row labels (Impact, left side) -->
+      <text x="270" y="144" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" text-anchor="end" letter-spacing="0.10em">SEVERE</text>
+      <text x="270" y="224" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" text-anchor="end" letter-spacing="0.10em">MAJOR</text>
+      <text x="270" y="304" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" text-anchor="end" letter-spacing="0.10em">MODERATE</text>
+      <text x="270" y="384" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" text-anchor="end" letter-spacing="0.10em">MINOR</text>
+      <text x="216" y="84" fill="#2d3142" font-size="9" font-weight="500" font-family="'Geist Mono', monospace" letter-spacing="0.14em">IMPACT</text>
+
+      <!-- Column labels (Likelihood, bottom) -->
+      <text x="330" y="436" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.06em">RARE</text>
+      <text x="430" y="436" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.06em">UNLIKELY</text>
+      <text x="530" y="436" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.06em">LIKELY</text>
+      <text x="630" y="436" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.06em">ALMOST CERTAIN</text>
+      <text x="480" y="458" fill="#2d3142" font-size="9" font-weight="500" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.14em">LIKELIHOOD</text>
+
+      <!-- Named risks -->
+      <!-- Focal: Data breach @ likelihood4,impact4 -->
+      <circle cx="612" cy="122" r="6" fill="rgba(235,108,54,0.9)" stroke="#eb6c36" stroke-width="1.2"/>
+      <rect x="596" y="130" width="70" height="24" rx="2" fill="rgba(245,245,245,0.85)"/>
+      <text x="600" y="140" fill="#2d3142" font-size="9" font-weight="600" font-family="'Geist', sans-serif">Data breach</text>
+      <text x="600" y="151" fill="#eb6c36" font-size="7" font-family="'Geist Mono', monospace">SCORE 16 · FOCAL</text>
+
+      <!-- Vendor lock-in @ likelihood3,impact3 -->
+      <circle cx="512" cy="202" r="4" fill="#2d3142"/>
+      <rect x="500" y="208" width="76" height="20" rx="2" fill="rgba(245,245,245,0.85)"/>
+      <text x="504" y="218" fill="#2d3142" font-size="9" font-weight="600" font-family="'Geist', sans-serif">Vendor lock-in</text>
+      <text x="504" y="227" fill="#4f5d75" font-size="7" font-family="'Geist Mono', monospace">SCORE 9</text>
+
+      <!-- Key-person dependency @ likelihood2,impact3 -->
+      <circle cx="412" cy="202" r="4" fill="#2d3142"/>
+      <rect x="390" y="208" width="88" height="30" rx="2" fill="rgba(245,245,245,0.85)"/>
+      <text x="394" y="218" fill="#2d3142" font-size="9" font-weight="600" font-family="'Geist', sans-serif">Key-person</text>
+      <text x="394" y="229" fill="#2d3142" font-size="9" font-weight="600" font-family="'Geist', sans-serif">dependency</text>
+      <text x="394" y="237" fill="#4f5d75" font-size="7" font-family="'Geist Mono', monospace">SCORE 6</text>
+
+      <!-- Scope creep @ likelihood4,impact2 -->
+      <circle cx="612" cy="282" r="4" fill="#2d3142"/>
+      <rect x="600" y="288" width="72" height="20" rx="2" fill="rgba(245,245,245,0.85)"/>
+      <text x="604" y="298" fill="#2d3142" font-size="9" font-weight="600" font-family="'Geist', sans-serif">Scope creep</text>
+      <text x="604" y="307" fill="#4f5d75" font-size="7" font-family="'Geist Mono', monospace">SCORE 8</text>
+
+      <!-- Minor UI bugs @ likelihood4,impact1 -->
+      <circle cx="612" cy="362" r="4" fill="#2d3142"/>
+      <rect x="600" y="368" width="76" height="20" rx="2" fill="rgba(245,245,245,0.85)"/>
+      <text x="604" y="378" fill="#2d3142" font-size="9" font-weight="600" font-family="'Geist', sans-serif">Minor UI bugs</text>
+      <text x="604" y="387" fill="#4f5d75" font-size="7" font-family="'Geist Mono', monospace">SCORE 4</text>
+
+      <!-- Legend -->
+      <line x1="40" y1="600" x2="860" y2="600" stroke="rgba(45,49,66,0.10)" stroke-width="0.8"/>
+      <text x="40" y="622" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" letter-spacing="0.14em">SEVERITY</text>
+      <rect x="120" y="612" width="24" height="14" fill="rgba(235,108,54,0.05)" stroke="rgba(45,49,66,0.12)"/>
+      <rect x="148" y="612" width="24" height="14" fill="rgba(235,108,54,0.16)" stroke="rgba(45,49,66,0.12)"/>
+      <rect x="176" y="612" width="24" height="14" fill="rgba(235,108,54,0.28)" stroke="rgba(45,49,66,0.12)"/>
+      <rect x="204" y="612" width="24" height="14" fill="rgba(235,108,54,0.40)" stroke="rgba(45,49,66,0.12)"/>
+      <text x="120" y="642" fill="#7a8399" font-size="7.5" font-family="'Geist', sans-serif">Low</text>
+      <text x="204" y="642" fill="#7a8399" font-size="7.5" font-family="'Geist', sans-serif" text-anchor="end">Critical</text>
+      <circle cx="280" cy="619" r="6" fill="rgba(235,108,54,0.9)" stroke="#eb6c36" stroke-width="1.2"/>
+      <text x="296" y="623" fill="#4f5d75" font-size="8.5" font-family="'Geist', sans-serif">Focal risk — reviewed first</text>
+      <circle cx="480" cy="619" r="4" fill="#2d3142"/>
+      <text x="494" y="623" fill="#4f5d75" font-size="8.5" font-family="'Geist', sans-serif">Tracked risk</text>
+    </svg>
+  </div>
+</body>
+</html>

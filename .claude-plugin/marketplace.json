@@ -1,0 +1,15 @@
+{
+  "name": "diagram-design",
+  "metadata": {
+    "description": "32 editorial diagram types as self-contained HTML + inline SVG, skinnable to match your brand via a deterministic brand-scan + re-skin toolchain."
+  },
+  "owner": {
+    "name": "Jenu"
+  },
+  "plugins": [
+    {
+      "name": "diagram-design",
+      "source": "./"
+    }
+  ]
+}

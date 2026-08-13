@@ -1,0 +1,15 @@
+{
+  "name": "diagram-design",
+  "description": "32 editorial diagram types as self-contained HTML + inline SVG — light/dark/full-editorial variants, plus a toolchain that scans your website's colors and fonts and re-skins the whole gallery instantly.",
+  "version": "2.0.0",
+  "license": "MIT",
+  "keywords": [
+    "diagrams",
+    "svg",
+    "architecture",
+    "flowchart",
+    "visualization",
+    "editorial",
+    "brand"
+  ]
+}
